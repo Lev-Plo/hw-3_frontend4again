@@ -1,0 +1,19 @@
+.img-planet {
+    width: 370px;
+    height: 350px;
+}
+
+.description-planet {
+    font-size: 25px;
+}
+
+.section-planet {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.section-planet.show {
+  opacity: 1;
+  transform: translateY(0);
+}
